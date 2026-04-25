@@ -1,0 +1,36 @@
+version: 2
+
+sources:
+  - name: kaggle
+    database: f1-big-data-final-project
+    schema: f1_kaggle_openf1db
+    tables:
+      - name: drivers
+        description: "F1 drivers from Kaggle dataset"
+      - name: lap_times
+        description: "Lap times from Kaggle dataset"
+      - name: pit_stops_k
+        description: "Pit stops from Kaggle dataset"
+      - name: races
+        description: "Race details from Kaggle dataset"
+
+  - name: openf1
+    database: f1-big-data-final-project
+    schema: openf1_session_db
+    tables:
+      - name: f1_car_data
+        description: "Car telemetry data from OpenF1"
+      - name: f1_laps
+        description: "Lap data from OpenF1"
+      - name: f1_overtakes
+        description: "Overtake events from OpenF1"
+      - name: f1_pit
+        description: "Pit stop data from OpenF1"
+      - name: f1_position
+        description: "Driver position data from OpenF1"
+      - name: f1_results
+        description: "Race results from OpenF1"
+      - name: f1_sessions
+        description: "Session data from OpenF1"
+      - name: f1_weather
+        description: "Weather data from OpenF1"

@@ -1,0 +1,82 @@
+user:
+  outputs:
+    default:
+      keyfile_json:
+        auth_provider_x509_cert_url: https://www.googleapis.com/oauth2/v1/certs
+        auth_uri: https://accounts.google.com/o/oauth2/auth
+        client_email: dbt-service-account@f1-big-data-final-project.iam.gserviceaccount.com
+        client_id: '113970666009632415854'
+        client_x509_cert_url: https://www.googleapis.com/robot/v1/metadata/x509/dbt-service-account%40f1-big-data-final-project.iam.gserviceaccount.com
+        private_key: '-----BEGIN PRIVATE KEY-----
+
+          MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCkmtzpMXVqQw3w
+
+          w95PH2+Qvdtw6gBGuveDDIVfLRR3qc49BaPfV/Iw4/4dD6d0eJJuP/QomXnN2zP2
+
+          diFZSz5x2jcj8wtAaeF1GmATpTGh9om7KUlWDc7XE4fTiICKHUgLK5knTZ9K3Rxg
+
+          jnswcMkLcWwTeoociFUTYTKmPoaz9OF3xEe2g1JFmhzgXha9kxOp4QgwNDlYEguL
+
+          dK3Muo43Qz2IiCaG8ofADrNykZ6F4ztpLAW0XmnsM18alAzyelnVV+LjuMwLGvWs
+
+          kLFZA1zqpDIefdbiGjjhBb0dLfcjbblki+uYX0Uh0VK4ORX0JtRqrkZUVgBEUwoi
+
+          E9G8Hg03AgMBAAECggEAAYF3JtzwdYXigULRbEjd1OWftcM2OG9qZzT8nVfEuamA
+
+          fPdpvdfIm+DiCLMFdZ/Kux5zpdFtl0/7hDQlbvMswY7c9UO6ZR7y1IbmvRdEQnaG
+
+          YQNqK9LZgwcnNWyovFqzN4LxFjZ0EBPAuDNldhZ6CFRDyFPVIpiuqow3keS9h7Tg
+
+          f4lTP7yVOiJL+caVd9KrWmDpGLSn0Dt/Dgg7VT+5mkQlwbZfb2quKPx2xqjWnZLu
+
+          dSiSiBqJ458gc6D9TCB3Wevm3w04mVkKDY20gvLGbpTDFxEnhSHr1R1beMBTNmBC
+
+          GY0LmJKmMRqssu5Z6y4dEvZKe7/pkzd5pOtlQWAk5QKBgQDQ73anPaS7wqDd2TkU
+
+          JAe04217E0e+iAAYwOC+faeGthNCa0UWK7dL9xgoW97HEzZdI/Ea6AC95WhDeIcK
+
+          KL4JHGoUZQc3mA0u+vbssBaQZeywJUQ0OpXwiccy6KS1vhL05RzzvevTEXWyLp8r
+
+          u0zIjBVezPJxFFFyegdj+QiRYwKBgQDJrwYxNNTIKsiE0Kx8V0wYgnE2l18gi50/
+
+          pKn76g8JN2tTyAQD2V4AyOj66nPzqzxVlbYIMAuvzSN4ZrhHRobyZfp+BWE8PWdH
+
+          nWufOtgjsUIA30kvPFvxo9BUx/Ia4MbQiTFqCAmk/CGi10xC0NulWhB+dseOtJNE
+
+          N/Arq9qnHQKBgQCTcboRMa5UFniBtq7SKM8Ld0emiCekLMOstEimBXS42zriL2M0
+
+          zyruP/TbXmHrqQI/XoLikwEbAY6/tonNwIzDTzsJI3ahY/tBwTeKNoXl5xfOAq6M
+
+          ESAI/KIHqie6XeVwz1LMK6YFcJfXY5FOQkJgcIMQQJ+C72y+1aDriy3hswKBgQDJ
+
+          Wrpd6hb9+OjU4Nk0EpvgZGrPS/UnMvw9jBJBdX6pfvDiZnDLvvpA4lToHabCAZVt
+
+          BNkF96HTVIUzMaqNTnZwDyw1IP3g/JTeROYrxL4BdHknEcWpKSPKbfgSjMTD3OHh
+
+          VPdGmtu2IhsazsROeOKxhOeuurulV9cnZombsCnOaQKBgAWaJ94UfTr/kXDkq+ax
+
+          1Zi/VJkqQHWTzZ9yYnfBXwwPblkYgWfTCPhRsqQ891Io0vudDe9YPAONPKN3+xNe
+
+          GE3jb4I+cJFhIDO/TR2etExQOFGWhmPdKfyoX7XrTf28GhMj+aBVo7GECAwf7x0m
+
+          WMniE4ey2uMJQsCS27HKdglC
+
+          -----END PRIVATE KEY-----
+
+          '
+        private_key_id: e7fe273744626549f6b24dd16f5d3a84c4e63716
+        project_id: f1-big-data-final-project
+        token_uri: https://oauth2.googleapis.com/token
+        type: service_account
+      method: service-account-json
+      project: f1-big-data-final-project
+      schema: f1_kaggle_openf1db
+      scopes:
+      - https://www.googleapis.com/auth/bigquery
+      - https://www.googleapis.com/auth/cloud-platform
+      - https://www.googleapis.com/auth/drive
+      - https://www.googleapis.com/auth/userinfo.email
+      target_name: default
+      threads: 4
+      type: bigquery
+  target: default
